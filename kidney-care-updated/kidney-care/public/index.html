@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kidney Care — Dialysis Center &amp; Patient Care Platform</title>
+  <meta name="description" content="Integrated dialysis center management and patient care portal with session scheduling, laboratory tracking, medications, and verified regional directories." />
+  <meta name="theme-color" content="#1677ff" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Kidney Care — Dialysis Center &amp; Patient Care Platform" />
+  <meta property="og:description" content="Manage dialysis operations, patient care schedules, lab results, and verified nephrology directories securely." />
+  <link rel="icon" href="/assets/images/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png" />
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/public.css" />
+  <link rel="stylesheet" href="/css/app.css" />
+</head>
+<body>
+  <a href="#root" class="kc-skip-link">Skip to main content</a>
+  <div id="offlineBar" class="kc-offline-bar hidden" role="status" aria-live="polite">
+    <span id="offlineMsg">You are currently offline. Changes cannot be saved until connection returns.</span>
+    <button type="button" data-action="retry-connection" id="offlineRetryBtn">Retry</button>
+  </div>
+  <div id="root">
+    <div class="kc-loading-box">
+      <span class="kc-spinner" aria-hidden="true"></span>
+      <span>Loading Kidney Care…</span>
+    </div>
+  </div>
+  <div id="toastStack" class="kc-toast-stack" aria-live="polite" aria-atomic="true"></div>
+  <div id="modalRoot"></div>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>
